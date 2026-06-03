@@ -1,0 +1,2 @@
+# Blazoit
+Newbies Vibe Coding
